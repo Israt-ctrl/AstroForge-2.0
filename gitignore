@@ -1,0 +1,10 @@
+# Local environment — never commit real credentials
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
