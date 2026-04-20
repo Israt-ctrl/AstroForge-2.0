@@ -50,7 +50,7 @@ $top_targets = $repo->getTopTargets(3);
                 <div style="width: <?php echo min(100, max(0, $target['roi_score'])); ?>%; background: linear-gradient(90deg, var(--accent-blue), var(--accent-purple)); height: 100%;"></div>
             </div>
         </div>
-
+ 
         <div style="margin-bottom: 1.5rem;">
             <span style="color: var(--text-secondary); font-size: 0.9rem;">Est. Value:</span>
             <span style="font-weight: 700; color: var(--accent-green); display: block; font-size: 1.25rem;">$<?php echo number_format($target['resource_value_usd']); ?></span>
